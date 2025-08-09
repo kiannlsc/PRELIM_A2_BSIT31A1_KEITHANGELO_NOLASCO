@@ -1,0 +1,27 @@
+body {
+    background-color: #4169E1; /
+    color: white; 
+}
+
+a, a:visited {
+    color: #FFD700; 
+}
+
+.card, .container, .table {
+    background-color: rgba(255, 255, 255, 0.1); 
+    border-radius: 8px;
+    padding: 15px;
+}
+
+button, input[type="submit"] {
+    background-color: #FFD700;
+    color: black;
+    border: none;
+    padding: 8px 12px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+    button:hover, input[type="submit"]:hover {
+        background-color: #FFC300;
+    }
